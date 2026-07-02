@@ -98,4 +98,7 @@ API Key Redaction: Any string matching production credential standards is automa
     └── logging_config.py      # Structured JsonFormatter
 TestingRun a quick smoke-test without submitting any order:Bashpython cli.py ping
 python cli.py account
-DisclaimerThis software is provided for educational and testing purposes only. It interacts exclusively with the Binance Futures Testnet, which uses simulated balances with no real monetary value. Do not use production API keys.
+
+
+Disclaimer : This software is provided for educational and testing purposes only.
+It interacts exclusively with the Binance Futures Testnet, which uses simulated balances with no real monetary value. Do not use production API keys.
